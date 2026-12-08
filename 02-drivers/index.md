@@ -1,19 +1,17 @@
 # Бизнес-драйверы
 
-Артефакты: `DRV-NN-slug.md`. Определение — [бизнес-драйвер](../../../glossary/terms/business-driver.md).
+- [DRV-01]Нет единого простого продукта
+- [DRV-02]Спрос на функции без коммерческого продукта
+- [DRV-03]Аудитория шире корпоративного сегмента
+- [DRV-04]Денежные решения без факта потребления
+- [DRV-05]Сбой на пути к провайдеру виден только по жалобам
+- [DRV-06]Каждое подключение — отдельная доработка
 
-Регламент — [product-intent-structure.md](../../../playbook/workflow/product-intent-structure.md). Навигация по репозиторию — [корневой index.md](../index.md).
+<!-- LINKS -->
 
-## Элементы
-
-| Id | Драйвер | Тип |
-| -- | ------- | --- |
-| [DRV-01](DRV-01-shared-contract-economics.md) | Экономика общего контракта | Причина изменений |
-| [DRV-02](DRV-02-single-provider-credential.md) | Один ключ провайдера на контракт | Ограничение |
-| [DRV-03](DRV-03-cost-allocation-obligation.md) | Обязательность обоснованной аллокации затрат | Ограничение |
-| [DRV-04](DRV-04-contractual-settlement.md) | Обязательная сверка взаиморасчётов | Ограничение |
-| [DRV-05](DRV-05-budget-planning-cycle.md) | Цикл бюджетирования | Причина изменений |
-| [DRV-06](DRV-06-provider-dependency.md) | Зависимость от внешнего провайдера | Причина изменений |
-| [DRV-07](DRV-07-opex-pressure.md) | Давление на операционные затраты | Причина изменений |
-| [DRV-08](DRV-08-replicable-problem.md) | Типовая проблема многих организаций | Причина изменений (вендор) |
-| [DRV-09](DRV-09-shared-cross-cutting-gateway.md) | Учёт, кэш и мониторинг как общий сервис | Причина изменений |
+[DRV-01]: DRV-01-no-unified-product.md
+[DRV-02]: DRV-02-open-source-demand.md
+[DRV-03]: DRV-03-audience-beyond-enterprise.md
+[DRV-04]: DRV-04-decisions-without-facts.md
+[DRV-05]: DRV-05-blind-until-user-complaints.md
+[DRV-06]: DRV-06-change-per-connection.md

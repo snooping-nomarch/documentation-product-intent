@@ -42,7 +42,7 @@
 ## Трассировка
 
 - Цели: [GOAL-01](../../01-goals/GOAL-01-budget-isolation.md), [GOAL-04](../../01-goals/GOAL-04-cost-reduction-by-caching.md), [GOAL-05](../../01-goals/GOAL-05-resilience-to-provider-downtime.md)
-- Драйверы: [DRV-06](../../02-drivers/DRV-06-provider-dependency.md), [DRV-07](../../02-drivers/DRV-07-opex-pressure.md), [DRV-09](../../02-drivers/DRV-09-shared-cross-cutting-gateway.md)
+- Драйверы: [DRV-01](../../02-drivers/DRV-01-no-unified-product.md)
 - Стейкхолдеры: [SH-03](../../03-stakeholders/SH-03-information-system-owner.md), [SH-04](../../03-stakeholders/SH-04-product-administrator.md), [SH-06](../../03-stakeholders/SH-06-external-data-provider.md)
 
 <!-- LINKS -->

@@ -10,6 +10,6 @@
 - Объяснимость расхождений с актом провайдера.
 - История потребления для переговоров об объёме и условиях следующего контракта.
 
-## Связанные цели
+## Трассировка
 
-- [GOAL-03](../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-07](../01-goals/GOAL-07-consumption-planning.md)
+- Цели: [GOAL-02](../01-goals/GOAL-02-consumption-accounting-and-reconciliation.md), [GOAL-06](../01-goals/GOAL-06-consumption-planning.md)

@@ -60,7 +60,6 @@
 
 - Ограниченный контекст: `CTX-05` ([readme.md](readme.md))
 - Цели: [GOAL-06](../../01-goals/GOAL-06-cost-allocation.md)
-- Драйверы: [DRV-03](../../02-drivers/DRV-03-cost-allocation-obligation.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-01][SH-01], [SH-02][SH-02]
 
 <!-- LINKS -->

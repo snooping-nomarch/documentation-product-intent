@@ -40,8 +40,7 @@
 
 ## Трассировка
 
-- Цели: [GOAL-03](../../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-10](../../01-goals/GOAL-10-fast-onboarding.md)
-- Драйверы: [DRV-01](../../02-drivers/DRV-01-shared-contract-economics.md), [DRV-02](../../02-drivers/DRV-02-single-provider-credential.md), [DRV-04](../../02-drivers/DRV-04-contractual-settlement.md)
+- Цели: [GOAL-03](../../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-09](../../01-goals/GOAL-09-fast-onboarding.md)
 - Стейкхолдеры: [SH-04](../../03-stakeholders/SH-04-product-administrator.md), [SH-05](../../03-stakeholders/SH-05-contract-manager.md), [SH-06](../../03-stakeholders/SH-06-external-data-provider.md)
 
 <!-- LINKS -->

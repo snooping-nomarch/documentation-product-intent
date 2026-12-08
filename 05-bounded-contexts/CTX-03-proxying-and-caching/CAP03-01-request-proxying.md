@@ -67,8 +67,7 @@
 ## Трассировка
 
 - Ограниченный контекст: `CTX-03` ([readme.md](readme.md))
-- Цели: [GOAL-01](../../01-goals/GOAL-01-budget-isolation.md), [GOAL-02](../../01-goals/GOAL-02-consumption-attribution.md), [GOAL-10](../../01-goals/GOAL-10-fast-onboarding.md)
-- Драйверы: [DRV-01](../../02-drivers/DRV-01-shared-contract-economics.md), [DRV-02](../../02-drivers/DRV-02-single-provider-credential.md)
+- Цели: [GOAL-01](../../01-goals/GOAL-01-budget-isolation.md), [GOAL-02](../../01-goals/GOAL-02-consumption-attribution.md), [GOAL-09](../../01-goals/GOAL-09-fast-onboarding.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-03][SH-03], [SH-02][SH-02], [SH-07][SH-07]
 
 <!-- LINKS -->

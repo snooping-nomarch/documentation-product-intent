@@ -69,7 +69,7 @@
 
 - Ограниченный контекст: `CTX-04` ([readme.md](readme.md))
 - Цели: [GOAL-02](../../01-goals/GOAL-02-consumption-attribution.md), [GOAL-03](../../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-04](../../01-goals/GOAL-04-cost-reduction-by-caching.md)
-- Драйверы: [DRV-02](../../02-drivers/DRV-02-single-provider-credential.md), [DRV-03](../../02-drivers/DRV-03-cost-allocation-obligation.md), [DRV-09](../../02-drivers/DRV-09-shared-cross-cutting-gateway.md)
+- Драйверы: [DRV-01](../../02-drivers/DRV-01-no-unified-product.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-01][SH-01], [SH-02][SH-02], [SH-05][SH-05]
 
 <!-- LINKS -->

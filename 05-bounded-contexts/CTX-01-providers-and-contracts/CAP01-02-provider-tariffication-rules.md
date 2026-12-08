@@ -64,7 +64,6 @@
 
 - Ограниченный контекст: `CTX-01` ([readme.md](readme.md))
 - Цели: [GOAL-03](../../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-06](../../01-goals/GOAL-06-cost-allocation.md)
-- Драйверы: [DRV-04](../../02-drivers/DRV-04-contractual-settlement.md), [DRV-03](../../02-drivers/DRV-03-cost-allocation-obligation.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-05][SH-05], [SH-01][SH-01], [SH-04][SH-04], [SH-06][SH-06]
 
 <!-- LINKS -->

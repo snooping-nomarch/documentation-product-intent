@@ -13,8 +13,3 @@
 
 - Сверка числа обращений к провайдеру по данным продукта с данными провайдера за период.
 - Нагрузочная проверка конкурентных запросов на границе лимита: превышение жёсткого лимита недопустимо.
-
-## Трассировка
-
-- Цели: [GOAL-01](../01-goals/GOAL-01-budget-isolation.md), [GOAL-02](../01-goals/GOAL-02-consumption-attribution.md), [GOAL-03](../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-06](../01-goals/GOAL-06-cost-allocation.md)
-- Стейкхолдеры: [SH-01](../03-stakeholders/SH-01-finance-controlling.md), [SH-05](../03-stakeholders/SH-05-contract-manager.md)

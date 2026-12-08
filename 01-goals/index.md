@@ -1,27 +1,21 @@
 # Бизнес-цели
 
-Артефакты: `GOAL-NN-slug.md`. Определение — [бизнес-цель](../../../glossary/terms/business-goal.md).
+- [GOAL-01] Жёсткая изоляция бюджетов потребителей
+- [GOAL-02] Достоверный учёт и сверка потребления
+- [GOAL-03] Снижение платного потребления за счёт кэша
+- [GOAL-04] Непрерывность работы при недоступности провайдера
+- [GOAL-05] Распределение фактического потребления для аллокации затрат
+- [GOAL-06] Аналитика истории для планирования потребления
+- [GOAL-07] Операционная наблюдаемость и трассировка обращений
+- [GOAL-08] Подключение провайдеров и потребителей без доработок
 
-Регламент — [product-intent-structure.md](../../../playbook/workflow/product-intent-structure.md). Навигация по репозиторию — [корневой index.md](../index.md).
+<!-- LINKS -->
 
-## Элементы
-
-### Цели покупателя
-
-| Id | Цель |
-| -- | ---- |
-| [GOAL-01](GOAL-01-budget-isolation.md) | Изоляция бюджетов потребителей |
-| [GOAL-02](GOAL-02-consumption-attribution.md) | Атрибуция потребления |
-| [GOAL-03](GOAL-03-provider-reconciliation.md) | Сверка взаиморасчётов с провайдером |
-| [GOAL-04](GOAL-04-cost-reduction-by-caching.md) | Снижение платного потребления за счёт кэша |
-| [GOAL-05](GOAL-05-resilience-to-provider-downtime.md) | Устойчивость к недоступности провайдера |
-| [GOAL-06](GOAL-06-cost-allocation.md) | Распределение потребления для аллокации затрат |
-| [GOAL-07](GOAL-07-consumption-planning.md) | Планирование потребления |
-| [GOAL-08](GOAL-08-upstream-observability.md) | Наблюдаемость обращений к провайдерам |
-
-### Цели вендора
-
-| Id | Цель |
-| -- | ---- |
-| [GOAL-09](GOAL-09-market-entry.md) | Выход на рынок организаций с общим внешним провайдером |
-| [GOAL-10](GOAL-10-fast-onboarding.md) | Быстрое подключение провайдеров и потребителей |
+[GOAL-01]: GOAL-01-budget-isolation.md
+[GOAL-02]: GOAL-02-consumption-accounting-and-reconciliation.md
+[GOAL-03]: GOAL-03-cost-reduction-by-caching.md
+[GOAL-04]: GOAL-04-resilience-to-provider-downtime.md
+[GOAL-05]: GOAL-05-cost-allocation.md
+[GOAL-06]: GOAL-06-consumption-planning.md
+[GOAL-07]: GOAL-07-upstream-observability.md
+[GOAL-08]: GOAL-08-fast-onboarding.md

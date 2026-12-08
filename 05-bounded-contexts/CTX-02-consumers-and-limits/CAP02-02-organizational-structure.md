@@ -57,7 +57,6 @@
 
 - Ограниченный контекст: `CTX-02` ([readme.md](readme.md))
 - Цели: [GOAL-02](../../01-goals/GOAL-02-consumption-attribution.md), [GOAL-06](../../01-goals/GOAL-06-cost-allocation.md), [GOAL-07](../../01-goals/GOAL-07-consumption-planning.md)
-- Драйверы: [DRV-03](../../02-drivers/DRV-03-cost-allocation-obligation.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-01][SH-01], [SH-02][SH-02], [SH-04][SH-04]
 
 <!-- LINKS -->

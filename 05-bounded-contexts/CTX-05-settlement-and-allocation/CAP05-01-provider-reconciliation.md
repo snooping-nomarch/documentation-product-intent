@@ -67,7 +67,6 @@
 
 - Ограниченный контекст: `CTX-05` ([readme.md](readme.md))
 - Цели: [GOAL-03](../../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-01](../../01-goals/GOAL-01-budget-isolation.md)
-- Драйверы: [DRV-04](../../02-drivers/DRV-04-contractual-settlement.md), [DRV-02](../../02-drivers/DRV-02-single-provider-credential.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-05][SH-05], [SH-01][SH-01], [SH-06][SH-06]
 
 <!-- LINKS -->

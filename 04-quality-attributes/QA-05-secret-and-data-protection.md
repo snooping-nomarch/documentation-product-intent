@@ -12,8 +12,3 @@
 ## Открытые вопросы
 
 - Как продукт обращается с персональными и иными чувствительными данными в запросах и ответах провайдера: допустимо ли их кэшировать и как долго хранить.
-
-## Трассировка
-
-- Цели: [GOAL-01](../01-goals/GOAL-01-budget-isolation.md), [GOAL-04](../01-goals/GOAL-04-cost-reduction-by-caching.md)
-- Стейкхолдеры: [SH-07](../03-stakeholders/SH-07-information-security.md), [SH-06](../03-stakeholders/SH-06-external-data-provider.md)

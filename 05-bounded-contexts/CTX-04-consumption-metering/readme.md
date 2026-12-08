@@ -42,7 +42,7 @@
 ## Трассировка
 
 - Цели: [GOAL-02](../../01-goals/GOAL-02-consumption-attribution.md), [GOAL-04](../../01-goals/GOAL-04-cost-reduction-by-caching.md), [GOAL-07](../../01-goals/GOAL-07-consumption-planning.md)
-- Драйверы: [DRV-02](../../02-drivers/DRV-02-single-provider-credential.md), [DRV-05](../../02-drivers/DRV-05-budget-planning-cycle.md), [DRV-09](../../02-drivers/DRV-09-shared-cross-cutting-gateway.md)
+- Драйверы: [DRV-01](../../02-drivers/DRV-01-no-unified-product.md)
 - Стейкхолдеры: [SH-01](../../03-stakeholders/SH-01-finance-controlling.md), [SH-02](../../03-stakeholders/SH-02-business-unit-head.md), [SH-05](../../03-stakeholders/SH-05-contract-manager.md)
 
 <!-- LINKS -->

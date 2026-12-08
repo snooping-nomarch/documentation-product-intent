@@ -40,7 +40,6 @@
 ## Трассировка
 
 - Цели: [GOAL-03](../../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-06](../../01-goals/GOAL-06-cost-allocation.md)
-- Драйверы: [DRV-03](../../02-drivers/DRV-03-cost-allocation-obligation.md), [DRV-04](../../02-drivers/DRV-04-contractual-settlement.md)
 - Стейкхолдеры: [SH-01](../../03-stakeholders/SH-01-finance-controlling.md), [SH-02](../../03-stakeholders/SH-02-business-unit-head.md), [SH-05](../../03-stakeholders/SH-05-contract-manager.md)
 
 <!-- LINKS -->

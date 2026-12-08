@@ -11,6 +11,6 @@
 - Раннее обнаружение проблем у провайдеров и инструменты разбора инцидентов.
 - История изменений настроек: кто, когда и что изменил.
 
-## Связанные цели
+## Трассировка
 
-- [GOAL-05](../01-goals/GOAL-05-resilience-to-provider-downtime.md), [GOAL-08](../01-goals/GOAL-08-upstream-observability.md), [GOAL-10](../01-goals/GOAL-10-fast-onboarding.md)
+- Цели: [GOAL-01](../01-goals/GOAL-01-budget-isolation.md), [GOAL-02](../01-goals/GOAL-02-consumption-accounting-and-reconciliation.md), [GOAL-03](../01-goals/GOAL-03-cost-reduction-by-caching.md), [GOAL-04](../01-goals/GOAL-04-resilience-to-provider-downtime.md), [GOAL-07](../01-goals/GOAL-07-upstream-observability.md), [GOAL-08](../01-goals/GOAL-08-fast-onboarding.md)

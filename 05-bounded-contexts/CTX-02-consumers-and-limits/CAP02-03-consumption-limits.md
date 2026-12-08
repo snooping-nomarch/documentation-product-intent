@@ -70,7 +70,7 @@
 
 - Ограниченный контекст: `CTX-02` ([readme.md](readme.md))
 - Цели: [GOAL-01](../../01-goals/GOAL-01-budget-isolation.md)
-- Драйверы: [DRV-01](../../02-drivers/DRV-01-shared-contract-economics.md)
+- Драйверы: [DRV-01](../../02-drivers/DRV-01-no-unified-product.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-02][SH-02], [SH-03][SH-03], [SH-04][SH-04], [SH-01][SH-01]
 
 <!-- LINKS -->

@@ -69,8 +69,7 @@
 ## Трассировка
 
 - Ограниченный контекст: `CTX-01` ([readme.md](readme.md))
-- Цели: [GOAL-10](../../01-goals/GOAL-10-fast-onboarding.md), [GOAL-03](../../01-goals/GOAL-03-provider-reconciliation.md)
-- Драйверы: [DRV-01](../../02-drivers/DRV-01-shared-contract-economics.md), [DRV-02](../../02-drivers/DRV-02-single-provider-credential.md), [DRV-08](../../02-drivers/DRV-08-replicable-problem.md)
+- Цели: [GOAL-09](../../01-goals/GOAL-09-fast-onboarding.md), [GOAL-03](../../01-goals/GOAL-03-provider-reconciliation.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-04][SH-04], [SH-05][SH-05], [SH-07][SH-07]
 
 <!-- LINKS -->

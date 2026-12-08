@@ -10,6 +10,6 @@
 - Подразделению начисляется только то, что его ИС фактически потребили; экономия от кэша достаётся подразделению.
 - Понимание собственного потребления в динамике для защиты бюджета на следующий период.
 
-## Связанные цели
+## Трассировка
 
-- [GOAL-01](../01-goals/GOAL-01-budget-isolation.md), [GOAL-02](../01-goals/GOAL-02-consumption-attribution.md), [GOAL-04](../01-goals/GOAL-04-cost-reduction-by-caching.md), [GOAL-06](../01-goals/GOAL-06-cost-allocation.md), [GOAL-07](../01-goals/GOAL-07-consumption-planning.md)
+- Цели: [GOAL-01](../01-goals/GOAL-01-budget-isolation.md), [GOAL-02](../01-goals/GOAL-02-consumption-accounting-and-reconciliation.md), [GOAL-03](../01-goals/GOAL-03-cost-reduction-by-caching.md), [GOAL-05](../01-goals/GOAL-05-cost-allocation.md), [GOAL-06](../01-goals/GOAL-06-consumption-planning.md)

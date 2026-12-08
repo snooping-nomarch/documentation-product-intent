@@ -66,7 +66,6 @@
 
 - Ограниченный контекст: `CTX-06` ([readme.md](readme.md))
 - Цели: [GOAL-08](../../01-goals/GOAL-08-upstream-observability.md)
-- Драйверы: [DRV-06](../../02-drivers/DRV-06-provider-dependency.md), [DRV-09](../../02-drivers/DRV-09-shared-cross-cutting-gateway.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-04][SH-04], [SH-03][SH-03], [SH-05][SH-05]
 
 <!-- LINKS -->

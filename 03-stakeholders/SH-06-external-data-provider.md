@@ -11,6 +11,6 @@
 - Ограничения провайдера на частоту и параллельность запросов действуют на весь контракт, а не на отдельную ИС.
 - Провайдер заинтересован в корректной сверке и в том, чтобы ключ контракта не утёк.
 
-## Связанные цели
+## Трассировка
 
-- [GOAL-03](../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-04](../01-goals/GOAL-04-cost-reduction-by-caching.md)
+- Цели: [GOAL-01](../01-goals/GOAL-01-budget-isolation.md), [GOAL-02](../01-goals/GOAL-02-consumption-accounting-and-reconciliation.md), [GOAL-03](../01-goals/GOAL-03-cost-reduction-by-caching.md), [GOAL-04](../01-goals/GOAL-04-resilience-to-provider-downtime.md)

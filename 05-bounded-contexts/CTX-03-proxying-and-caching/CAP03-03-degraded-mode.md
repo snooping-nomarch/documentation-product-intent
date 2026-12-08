@@ -66,7 +66,6 @@
 
 - Ограниченный контекст: `CTX-03` ([readme.md](readme.md))
 - Цели: [GOAL-05](../../01-goals/GOAL-05-resilience-to-provider-downtime.md)
-- Драйверы: [DRV-06](../../02-drivers/DRV-06-provider-dependency.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-03][SH-03], [SH-04][SH-04]
 
 <!-- LINKS -->

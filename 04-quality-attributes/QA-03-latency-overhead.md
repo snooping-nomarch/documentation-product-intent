@@ -11,8 +11,3 @@
 ## Как проверить
 
 - Сравнение времени ответа провайдера напрямую и через продукт на типовой нагрузке, по перцентилям.
-
-## Трассировка
-
-- Цели: [GOAL-01](../01-goals/GOAL-01-budget-isolation.md), [GOAL-04](../01-goals/GOAL-04-cost-reduction-by-caching.md)
-- Стейкхолдеры: [SH-03](../03-stakeholders/SH-03-information-system-owner.md)

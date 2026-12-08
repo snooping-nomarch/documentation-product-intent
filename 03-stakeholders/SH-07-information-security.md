@@ -11,6 +11,6 @@
 - Данные в кэше и в журналах защищены в соответствии с их чувствительностью.
 - В SaaS данные одной организации недоступны другой.
 
-## Связанные цели
+## Трассировка
 
-- [GOAL-01](../01-goals/GOAL-01-budget-isolation.md), [GOAL-08](../01-goals/GOAL-08-upstream-observability.md)
+- Цели: [GOAL-07](../01-goals/GOAL-07-upstream-observability.md)

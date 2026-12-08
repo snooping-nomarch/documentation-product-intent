@@ -66,7 +66,6 @@
 
 - Ограниченный контекст: `CTX-04` ([readme.md](readme.md))
 - Цели: [GOAL-07](../../01-goals/GOAL-07-consumption-planning.md), [GOAL-04](../../01-goals/GOAL-04-cost-reduction-by-caching.md)
-- Драйверы: [DRV-05](../../02-drivers/DRV-05-budget-planning-cycle.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-01][SH-01], [SH-02][SH-02], [SH-05][SH-05]
 
 <!-- LINKS -->

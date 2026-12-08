@@ -38,7 +38,6 @@
 ## Трассировка
 
 - Цели: [GOAL-08](../../01-goals/GOAL-08-upstream-observability.md), [GOAL-05](../../01-goals/GOAL-05-resilience-to-provider-downtime.md)
-- Драйверы: [DRV-06](../../02-drivers/DRV-06-provider-dependency.md), [DRV-09](../../02-drivers/DRV-09-shared-cross-cutting-gateway.md)
 - Стейкхолдеры: [SH-04](../../03-stakeholders/SH-04-product-administrator.md), [SH-03](../../03-stakeholders/SH-03-information-system-owner.md)
 
 <!-- LINKS -->

@@ -43,7 +43,7 @@
 ## Трассировка
 
 - Цели: [GOAL-01](../../01-goals/GOAL-01-budget-isolation.md), [GOAL-02](../../01-goals/GOAL-02-consumption-attribution.md)
-- Драйверы: [DRV-01](../../02-drivers/DRV-01-shared-contract-economics.md), [DRV-02](../../02-drivers/DRV-02-single-provider-credential.md)
+- Драйверы: [DRV-01](../../02-drivers/DRV-01-no-unified-product.md)
 - Стейкхолдеры: [SH-02](../../03-stakeholders/SH-02-business-unit-head.md), [SH-03](../../03-stakeholders/SH-03-information-system-owner.md), [SH-04](../../03-stakeholders/SH-04-product-administrator.md), [SH-07](../../03-stakeholders/SH-07-information-security.md)
 
 <!-- LINKS -->

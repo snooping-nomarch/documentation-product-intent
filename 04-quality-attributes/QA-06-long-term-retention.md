@@ -11,8 +11,3 @@
 ## Как проверить
 
 - Запрос потребления за самый ранний период в пределах срока хранения возвращает те же итоги, что были получены при закрытии этого периода.
-
-## Трассировка
-
-- Цели: [GOAL-03](../01-goals/GOAL-03-provider-reconciliation.md), [GOAL-06](../01-goals/GOAL-06-cost-allocation.md), [GOAL-07](../01-goals/GOAL-07-consumption-planning.md)
-- Стейкхолдеры: [SH-01](../03-stakeholders/SH-01-finance-controlling.md), [SH-05](../03-stakeholders/SH-05-contract-manager.md)

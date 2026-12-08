@@ -44,7 +44,6 @@
 
 - Отдача устаревших ответов при недоступности провайдера — [CAP03-03](CAP03-03-degraded-mode.md).
 - Подсчёт сэкономленных единиц — `CAP04-01`, `CAP04-02`.
-- Кэширование между разными организациями в SaaS — запрещено ([QA-07](../../04-quality-attributes/QA-07-tenant-isolation.md)).
 
 ## Инварианты и углубление
 
@@ -71,7 +70,7 @@
 
 - Ограниченный контекст: `CTX-03` ([readme.md](readme.md))
 - Цели: [GOAL-04](../../01-goals/GOAL-04-cost-reduction-by-caching.md)
-- Драйверы: [DRV-07](../../02-drivers/DRV-07-opex-pressure.md), [DRV-01](../../02-drivers/DRV-01-shared-contract-economics.md), [DRV-09](../../02-drivers/DRV-09-shared-cross-cutting-gateway.md)
+- Драйверы: [DRV-01](../../02-drivers/DRV-01-no-unified-product.md)
 - [Стейкхолдеры][STAKEHOLDER-TERM]: [SH-01][SH-01], [SH-02][SH-02], [SH-04][SH-04], [SH-06][SH-06], [SH-07][SH-07]
 
 <!-- LINKS -->

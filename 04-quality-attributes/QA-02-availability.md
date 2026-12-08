@@ -11,8 +11,3 @@
 ## Как проверить
 
 - Доля времени за месяц, когда продукт принимал и обслуживал запросы ИС, в сравнении с доступностью провайдеров за тот же период.
-
-## Трассировка
-
-- Цели: [GOAL-05](../01-goals/GOAL-05-resilience-to-provider-downtime.md)
-- Стейкхолдеры: [SH-03](../03-stakeholders/SH-03-information-system-owner.md), [SH-04](../03-stakeholders/SH-04-product-administrator.md)
