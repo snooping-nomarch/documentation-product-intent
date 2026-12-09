@@ -6,4 +6,4 @@
 
 ## Трассировка
 
-- Цели: [GOAL-01](../01-goals/GOAL-01-budget-isolation.md), [GOAL-02](../01-goals/GOAL-02-consumption-accounting-and-reconciliation.md), [GOAL-03](../01-goals/GOAL-03-cost-reduction-by-caching.md), [GOAL-04](../01-goals/GOAL-04-resilience-to-provider-downtime.md)
+- Цели: [GOAL-01](../01-goals/GOAL-01-key-limit-isolation.md), [GOAL-02](../01-goals/GOAL-02-request-facts.md), [GOAL-03](../01-goals/GOAL-03-cost-reduction-by-caching.md), [GOAL-04](../01-goals/GOAL-04-resilience-to-provider-downtime.md)
