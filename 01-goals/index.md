@@ -12,8 +12,8 @@
 - [GOAL-02] Полный учёт исходных обращений
 - [GOAL-03] Снижение числа обращений к провайдеру за счёт кэша
 - [GOAL-04] Непрерывность работы при недоступности провайдера
-- [GOAL-07] Операционная наблюдаемость и трассировка обращений
-- [GOAL-08] Подключение провайдеров и ключей без доработок
+- [GOAL-05] Операционная наблюдаемость и трассировка обращений
+- [GOAL-06] Подключение провайдеров и ключей без доработок
 
 <!-- LINKS -->
 
@@ -21,5 +21,5 @@
 [GOAL-02]: GOAL-02-request-facts.md
 [GOAL-03]: GOAL-03-cost-reduction-by-caching.md
 [GOAL-04]: GOAL-04-resilience-to-provider-downtime.md
-[GOAL-07]: GOAL-07-upstream-observability.md
-[GOAL-08]: GOAL-08-fast-onboarding.md
+[GOAL-05]: GOAL-05-upstream-observability.md
+[GOAL-06]: GOAL-06-fast-onboarding.md

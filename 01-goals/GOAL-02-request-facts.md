@@ -4,10 +4,10 @@
 
 **Метрики:** доля запросов без записи — ноль.
 
-**Граница:** записи полные и доступны другим системам как факты. Агрегирование, отбор и представление — вне продукта. Запись не заменяет трассировку пути из [GOAL-07](GOAL-07-upstream-observability.md).
+**Граница:** записи полные и доступны другим системам как факты. Агрегирование, отбор и представление — вне продукта. Запись не заменяет трассировку пути из [GOAL-05](GOAL-05-upstream-observability.md).
 
 ## Трассировка
 
-- Цели: [GOAL-01](GOAL-01-key-limit-isolation.md), [GOAL-07](GOAL-07-upstream-observability.md)
+- Цели: [GOAL-01](GOAL-01-key-limit-isolation.md), [GOAL-05](GOAL-05-upstream-observability.md)
 - Драйверы: [DRV-01](../02-drivers/DRV-01-no-unified-product.md)
-- Стейкхолдеры: [SH-04](../03-stakeholders/SH-04-product-administrator.md), [SH-06](../03-stakeholders/SH-06-external-data-provider.md)
+- Стейкхолдеры: [SH-02](../03-stakeholders/SH-02-product-administrator.md), [SH-03](../03-stakeholders/SH-03-external-data-provider.md)

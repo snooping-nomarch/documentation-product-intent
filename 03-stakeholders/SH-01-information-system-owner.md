@@ -1,4 +1,4 @@
-# SH-03: Владелец и команда информационной системы
+# SH-01: Владелец и команда информационной системы
 
 Тип: основной пользователь (через программный интерфейс).
 
@@ -14,4 +14,4 @@
 
 ## Трассировка
 
-- Цели: [GOAL-01](../01-goals/GOAL-01-key-limit-isolation.md), [GOAL-04](../01-goals/GOAL-04-resilience-to-provider-downtime.md), [GOAL-07](../01-goals/GOAL-07-upstream-observability.md), [GOAL-08](../01-goals/GOAL-08-fast-onboarding.md)
+- Цели: [GOAL-01](../01-goals/GOAL-01-key-limit-isolation.md), [GOAL-04](../01-goals/GOAL-04-resilience-to-provider-downtime.md), [GOAL-05](../01-goals/GOAL-05-upstream-observability.md), [GOAL-06](../01-goals/GOAL-06-fast-onboarding.md)

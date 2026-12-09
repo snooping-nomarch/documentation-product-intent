@@ -10,4 +10,4 @@
 
 - Цели: [GOAL-04](GOAL-04-resilience-to-provider-downtime.md)
 - Драйверы: [DRV-01](../02-drivers/DRV-01-no-unified-product.md)
-- Стейкхолдеры: [SH-04](../03-stakeholders/SH-04-product-administrator.md), [SH-06](../03-stakeholders/SH-06-external-data-provider.md)
+- Стейкхолдеры: [SH-02](../03-stakeholders/SH-02-product-administrator.md), [SH-03](../03-stakeholders/SH-03-external-data-provider.md)

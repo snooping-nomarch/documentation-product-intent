@@ -1,4 +1,4 @@
-# GOAL-07 Операционная наблюдаемость и трассировка обращений
+# GOAL-05 Операционная наблюдаемость и трассировка обращений
 
 **Формулировка:** обнаруживать деградацию и недоступность провайдеров раньше пользователей и восстанавливать полный путь обращения: внутренний ключ → решение продукта (кэш/отказ/обращение к провайдеру) → ответ провайдера.
 
@@ -9,5 +9,5 @@
 ## Трассировка
 
 - Цели: [GOAL-02](GOAL-02-request-facts.md), [GOAL-04](GOAL-04-resilience-to-provider-downtime.md)
-- Драйверы: [DRV-05](../02-drivers/DRV-05-blind-until-user-complaints.md)
-- Стейкхолдеры: [SH-03](../03-stakeholders/SH-03-information-system-owner.md), [SH-04](../03-stakeholders/SH-04-product-administrator.md), [SH-07](../03-stakeholders/SH-07-information-security.md)
+- Драйверы: [DRV-04](../02-drivers/DRV-04-blind-until-user-complaints.md)
+- Стейкхолдеры: [SH-01](../03-stakeholders/SH-01-information-system-owner.md), [SH-02](../03-stakeholders/SH-02-product-administrator.md), [SH-04](../03-stakeholders/SH-04-information-security.md)

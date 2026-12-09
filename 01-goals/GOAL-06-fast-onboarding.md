@@ -1,4 +1,4 @@
-# GOAL-08 Подключение провайдеров и ключей без доработок
+# GOAL-06 Подключение провайдеров и ключей без доработок
 
 **Формулировка:** позволять пользователям продукта подключать нового провайдера и новые внутренние ключи своими силами — конфигурацией, без доработки продукта. Вызывающая сторона подключается сменой адреса и ключа.
 
@@ -6,5 +6,5 @@
 
 ## Трассировка
 
-- Драйверы: [DRV-06](../02-drivers/DRV-06-change-per-connection.md)
-- Стейкхолдеры: [SH-03](../03-stakeholders/SH-03-information-system-owner.md), [SH-04](../03-stakeholders/SH-04-product-administrator.md)
+- Драйверы: [DRV-05](../02-drivers/DRV-05-change-per-connection.md)
+- Стейкхолдеры: [SH-01](../03-stakeholders/SH-01-information-system-owner.md), [SH-02](../03-stakeholders/SH-02-product-administrator.md)
